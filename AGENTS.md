@@ -93,7 +93,7 @@ storage.
 Local copies live in `docs/rfc/`:
 
 | File | Subject |
-|------|---------|
+| ---- | ------- |
 | `rfc8555.txt` | ACME protocol |
 | `rfc5280.txt` | Internet X.509 PKI — Certificate and CRL Profile |
 | `rfc6962.txt` | Certificate Transparency v1 |

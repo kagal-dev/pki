@@ -9,7 +9,7 @@ utilities.
 ### Current
 
 | Export | Description | Dependencies |
-|--------|-------------|--------------|
+| -------- | ------------- | -------------- |
 | `@kagal/acme/types` | Interfaces, const tuples, ReadonlySet constants, branded `Base64url` / `Base64urlAlphabet` / `PEM` | none |
 | `@kagal/acme/schema` | Valibot validators | valibot |
 | `@kagal/acme/utils` | base64url codec, random bytes, JWK thumbprint, JWK export / parse | WebCrypto, jose, /schema |
@@ -19,7 +19,7 @@ utilities.
 ### Planned
 
 | Export | Description | Dependencies |
-|--------|-------------|--------------|
+| -------- | ------------- | -------------- |
 | `@kagal/acme/utils` | + CSR parsing, cert inspection, ARI cert ID, PEM helpers | + @peculiar/x509, pkijs |
 | `@kagal/acme/client` | + Client state machines | /schema, /utils |
 | `@kagal/acme/server` | + Server state machines | /schema, /utils |

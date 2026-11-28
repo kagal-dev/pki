@@ -25,7 +25,7 @@ The `/client` and `/server` sub-paths compose
 ### Current
 
 | Export | Purpose |
-|--------|---------|
+| -------- | --------- |
 | `@kagal/acme/types` | Interfaces, const tuples, ReadonlySet, branded strings, `narrow()` |
 | `@kagal/acme/schema` | Valibot validators conforming to `/types` |
 | `@kagal/acme/utils` | base64url codec, random bytes, RFC 7638 JWK thumbprint, JWK export / parse |
@@ -35,7 +35,7 @@ The `/client` and `/server` sub-paths compose
 ### Planned
 
 | Export | Purpose |
-|--------|---------|
+| -------- | --------- |
 | `@kagal/acme/utils` | + CSR, cert, ARI, PEM utilities |
 | `@kagal/acme/client` | + Client state machines |
 | `@kagal/acme/server` | + Server state machines |
