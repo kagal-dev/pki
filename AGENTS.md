@@ -277,7 +277,7 @@ Each package has multiple tsconfig files:
   build.config.ts, vitest.config.ts
 - `tsconfig.tests.json` — test files and compile-time
   type assertions (`@kagal/ca` also adds
-  `@cloudflare/vitest-pool-workers/types`)
+  `@cloudflare/vitest-plugin/types`)
 
 The root `tsconfig.json` provides shared compiler
 options (ESNext, bundler resolution, strict mode).
@@ -286,8 +286,8 @@ options (ESNext, bundler resolution, strict mode).
 
 - All packages use Vitest
 - `@kagal/acme` runs tests in Node.js
-- `@kagal/ca` uses `@cloudflare/vitest-pool-workers`
-  to run tests inside workerd. It has a `wrangler.jsonc`
+- `@kagal/ca` uses `@cloudflare/vitest-plugin` to
+  run tests inside workerd. It has a `wrangler.jsonc`
   for test bindings and a `tsconfig.tests.json` for
   test type-checking.
 - Test files: `*.test.ts` under `src/__tests__/`
