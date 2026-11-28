@@ -1,2 +1,10 @@
+# cspell:words tsdoc
+
 packages:
   - packages/*
+
+# eslint-plugin-tsdoc (via @poupe/eslint-config) pins
+# @typescript-eslint/utils ~8.56, whose typescript peer stops below
+# the 6.0 that @poupe/eslint-config supplies; 8.67 accepts it.
+overrides:
+  '@typescript-eslint/utils': ^8.67.0
