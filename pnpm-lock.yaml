@@ -55,8 +55,8 @@ importers:
         specifier: ~0.10.2
         version: 0.10.2(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.6.1)))(eslint@10.16.0(jiti@2.6.1))(vue-eslint-parser@10.4.0(eslint@10.16.0(jiti@2.6.1)))
       '@types/node':
-        specifier: ^20.19.39
-        version: 20.19.39
+        specifier: ^20.19.43
+        version: 20.19.43
       '@vitest/coverage-istanbul':
         specifier: ^4.1.5
         version: 4.1.5(vitest@4.1.5)
@@ -80,7 +80,7 @@ importers:
         version: 3.6.1(typescript@5.9.3)
       vitest:
         specifier: ^4.1.5
-        version: 4.1.5(@types/node@20.19.39)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
+        version: 4.1.5(@types/node@20.19.43)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
 
   packages/@kagal-ca:
     dependencies:
@@ -90,7 +90,7 @@ importers:
     devDependencies:
       '@cloudflare/vitest-plugin':
         specifier: ^1.10.0
-        version: 1.10.0(@types/node@20.19.39)(vitest@4.1.5)
+        version: 1.10.0(@types/node@20.19.43)(vitest@4.1.5)
       '@cloudflare/workers-types':
         specifier: ^4.20260317.1
         version: 4.20260317.1
@@ -107,8 +107,8 @@ importers:
         specifier: ~0.10.2
         version: 0.10.2(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.6.1)))(eslint@10.16.0(jiti@2.6.1))(vue-eslint-parser@10.4.0(eslint@10.16.0(jiti@2.6.1)))
       '@types/node':
-        specifier: ^20.19.39
-        version: 20.19.39
+        specifier: ^20.19.43
+        version: 20.19.43
       '@vitest/coverage-istanbul':
         specifier: ^4.1.5
         version: 4.1.5(vitest@4.1.5)
@@ -132,7 +132,7 @@ importers:
         version: 3.6.1(typescript@5.9.3)
       vitest:
         specifier: ^4.1.5
-        version: 4.1.5(@types/node@20.19.39)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
+        version: 4.1.5(@types/node@20.19.43)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
 
   packages/@kagal-ct:
     dependencies:
@@ -153,8 +153,8 @@ importers:
         specifier: ~0.10.2
         version: 0.10.2(@eslint/js@10.0.1(eslint@10.16.0(jiti@2.6.1)))(eslint@10.16.0(jiti@2.6.1))(vue-eslint-parser@10.4.0(eslint@10.16.0(jiti@2.6.1)))
       '@types/node':
-        specifier: ^20.19.39
-        version: 20.19.39
+        specifier: ^20.19.43
+        version: 20.19.43
       '@vitest/coverage-istanbul':
         specifier: ^4.1.5
         version: 4.1.5(vitest@4.1.5)
@@ -178,7 +178,7 @@ importers:
         version: 3.6.1(typescript@5.9.3)
       vitest:
         specifier: ^4.1.5
-        version: 4.1.5(@types/node@20.19.39)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
+        version: 4.1.5(@types/node@20.19.43)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
 
 packages:
 
@@ -1725,8 +1725,8 @@ packages:
   '@types/ms@2.1.0':
     resolution: {integrity: sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==}
 
-  '@types/node@20.19.39':
-    resolution: {integrity: sha512-orrrD74MBUyK8jOAD/r0+lfa1I2MO6I+vAkmAWzMYbCcgrN4lCrmK52gRFQq/JRxfYPfonkr4b0jcY7Olqdqbw==}
+  '@types/node@20.19.43':
+    resolution: {integrity: sha512-6oYBAi5ikg4Pl+kGsoYtawUMBT2zZMCvPNF7pVLnHZfd1zf38DRiWn/gT01RYCdUqkv7Fhr+C9ot4/tb+2sVvA==}
 
   '@types/resolve@1.20.2':
     resolution: {integrity: sha512-60BCwRFOZCQhDncwQdxxeOEEkbc5dIMccYLwbxsS4TUNeVECQ/pBJ0j09mrHOl/JJvpRPGwO9SvE4nR2Nb/a4Q==}
@@ -3734,12 +3734,12 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cloudflare/vitest-plugin@1.10.0(@types/node@20.19.39)(vitest@4.1.5)':
+  '@cloudflare/vitest-plugin@1.10.0(@types/node@20.19.43)(vitest@4.1.5)':
     dependencies:
       cjs-module-lexer: 1.2.3
       esbuild: 0.28.2
-      miniflare: 5.20261127.0-beta(@types/node@20.19.39)
-      vitest: 4.1.5(@types/node@20.19.39)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
+      miniflare: 5.20261127.0-beta(@types/node@20.19.43)
+      vitest: 4.1.5(@types/node@20.19.43)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
       zod: 4.6.6
     transitivePeerDependencies:
       - '@types/node'
@@ -4802,7 +4802,7 @@ snapshots:
 
   '@types/ms@2.1.0': {}
 
-  '@types/node@20.19.39':
+  '@types/node@20.19.43':
     dependencies:
       undici-types: 6.21.0
 
@@ -4917,7 +4917,7 @@ snapshots:
       magicast: 0.5.2
       obug: 2.1.1
       tinyrainbow: 3.1.0
-      vitest: 4.1.5(@types/node@20.19.39)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
+      vitest: 4.1.5(@types/node@20.19.43)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
     transitivePeerDependencies:
       - supports-color
 
@@ -4930,13 +4930,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.5(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))':
+  '@vitest/mocker@4.1.5(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))':
     dependencies:
       '@vitest/spy': 4.1.5
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3)
+      vite: 8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3)
 
   '@vitest/pretty-format@4.1.5':
     dependencies:
@@ -6108,10 +6108,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  miniflare@5.20261127.0-beta(@types/node@20.19.39):
+  miniflare@5.20261127.0-beta(@types/node@20.19.43):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
-      sharp: 0.35.5(@types/node@20.19.39)
+      sharp: 0.35.5(@types/node@20.19.43)
       undici: 7.30.2
       workerd: 1.20261127.1
       ws: 8.21.0
@@ -6568,7 +6568,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  sharp@0.35.5(@types/node@20.19.39):
+  sharp@0.35.5(@types/node@20.19.43):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -6599,7 +6599,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 20.19.39
+      '@types/node': 20.19.43
 
   shebang-command@2.0.0:
     dependencies:
@@ -6784,7 +6784,7 @@ snapshots:
 
   validate-npm-package-name@7.0.2: {}
 
-  vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3):
+  vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3):
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.4
@@ -6792,7 +6792,7 @@ snapshots:
       rolldown: 1.0.0-rc.11(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)
       tinyglobby: 0.2.16
     optionalDependencies:
-      '@types/node': 20.19.39
+      '@types/node': 20.19.43
       esbuild: 0.27.3
       fsevents: 2.3.3
       jiti: 2.6.1
@@ -6801,10 +6801,10 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  vitest@4.1.5(@types/node@20.19.39)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3)):
+  vitest@4.1.5(@types/node@20.19.43)(@vitest/coverage-istanbul@4.1.5)(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3)):
     dependencies:
       '@vitest/expect': 4.1.5
-      '@vitest/mocker': 4.1.5(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
+      '@vitest/mocker': 4.1.5(vite@8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3))
       '@vitest/pretty-format': 4.1.5
       '@vitest/runner': 4.1.5
       '@vitest/snapshot': 4.1.5
@@ -6821,10 +6821,10 @@ snapshots:
       tinyexec: 1.0.4
       tinyglobby: 0.2.16
       tinyrainbow: 3.1.0
-      vite: 8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.39)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3)
+      vite: 8.0.2(@emnapi/core@1.9.1)(@emnapi/runtime@1.11.3)(@types/node@20.19.43)(esbuild@0.27.3)(jiti@2.6.1)(yaml@2.8.3)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 20.19.39
+      '@types/node': 20.19.43
       '@vitest/coverage-istanbul': 4.1.5(vitest@4.1.5)
     transitivePeerDependencies:
       - msw
