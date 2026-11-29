@@ -1,4 +1,4 @@
-// Minimal wrangler config for vitest-pool-workers.
+// Minimal wrangler config for @cloudflare/vitest-plugin.
 // Not used for deployment.
 {
   "name": "kagal-ca-test",

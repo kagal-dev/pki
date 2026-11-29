@@ -7,7 +7,7 @@ dependencies.
 ## Sub-path Exports
 
 | Export | Description | Deps |
-|--------|-------------|------|
+| ------ | ----------- | ---- |
 | `@kagal/ct/types` | CT interfaces (STH, SCT, proofs, log entries) | none |
 | `@kagal/ct/schema` | Valibot validators | valibot |
 
