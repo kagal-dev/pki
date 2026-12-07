@@ -121,6 +121,7 @@ pnpm type-check         # Type-check all packages
 pnpm precommit          # dev:prepare → lint → type-check → build → test
 pnpm prepack            # lint:root:check → per-package prepack
 pnpm test:coverage      # test with istanbul coverage report
+pnpm test:compat        # load the built dist/ under plain Node (needs build)
 ```
 
 Per-package commands via `--filter`:
@@ -291,6 +292,11 @@ options (ESNext, bundler resolution, strict mode).
   for test bindings and a `tsconfig.tests.json` for
   test type-checking.
 - Test files: `*.test.ts` under `src/__tests__/`
+- `src/__tests__/compat.mjs` in each package is a
+  framework-free smoke probe of the built `dist/`
+  entries, run by `test:compat`. The Compat workflow
+  runs it on each Node version in its matrix.
+  Behaviour coverage belongs in the Vitest suite.
 - `@kagal/cross-test` (external dep) provides the
   conditional stub helper for `prepare` scripts
 

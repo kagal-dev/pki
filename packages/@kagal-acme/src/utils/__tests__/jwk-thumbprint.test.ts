@@ -30,7 +30,10 @@ const ecP256KeyB: ECJWK = {
   y: asBase64url('x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0'),
 };
 
-/** OKP Ed25519 (RFC 8032 §7.1 test 1, 32-byte public key). */
+/**
+ * OKP Ed25519 (RFC 8032 §7.1 test 1, 32-byte public key;
+ * RFC 8037 Appendix A.2).
+ */
 const okpEd25519Key: OKPJWK = {
   kty: 'OKP',
   crv: 'Ed25519',
@@ -67,26 +70,28 @@ describe('jwkThumbprint', () => {
       .toBe('NzbLsXh8uDCcd-6MNwXF4W_7noWXFZAfHkxZsRGC9Xs');
   });
 
-  it('canonicalises OKP keys (crv, kty, x; lex order)', async () => {
-    // No published RFC test vector for OKP thumbprints —
-    // assert structural properties: deterministic and
-    // independent of input member ordering / extras.
-    const a = await jwkThumbprint(okpEd25519Key);
-    const b = await jwkThumbprint({
+  it('matches the RFC 8037 Appendix A.3 Ed25519 test vector', async () => {
+    // Canonical form is crv, kty, x in lexicographic order;
+    // extra members `alg` and `kid` are excluded.
+    const want = 'kPrK_qmxVWaYVA9wwBF6Iuo3vVzz7TxHCTwXBygrS4k';
+    const bare = await jwkThumbprint(okpEd25519Key);
+    const decorated = await jwkThumbprint({
       ...okpEd25519Key,
       kid: 'noise',
       alg: 'EdDSA',
     });
-    expect(a).toBe(b);
-    expect(a).toHaveLength(43);
+    expect(bare).toBe(want);
+    expect(decorated).toBe(want);
   });
 
-  it('is deterministic for EC P-256 keys', async () => {
-    const a = await jwkThumbprint(ecP256KeyA);
-    const b = await jwkThumbprint(ecP256KeyA);
-    expect(a).toBe(b);
-    // SHA-256 → 32 bytes → 43 base64url chars (no padding)
-    expect(a).toHaveLength(43);
+  it('matches the thumbprint of the RFC 7517 Appendix A.1 EC key', async () => {
+    // No RFC publishes this key's thumbprint. The value is
+    // the base64url SHA-256 of its RFC 7638 canonical form
+    // (crv, kty, x, y in lexicographic order), computed
+    // with node:crypto independently of jwkThumbprint.
+    const thumb = await jwkThumbprint(ecP256KeyA);
+    expect(thumb)
+      .toBe('cn-I_WNMClehiVp51i_0VpOENW1upEerA8sEam5hn-s');
   });
 
   it('ignores optional base members (kid, alg, use, x5c, …)', async () => {
